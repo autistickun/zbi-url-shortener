@@ -1,6 +1,10 @@
 <div align="center">
 
-<img width="180" height="180" alt="zbi.baby logo" src="https://github.com/user-attachments/assets/a4cf54e4-8dc1-42ef-a1e1-613544b4fe5d" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="zbi.baby.png" />
+  <source media="(prefers-color-scheme: light)" srcset="zbi.baby-dark.png" />
+  <img width="180" height="180" alt="zbi.baby logo" src="zbi.baby.png" />
+</picture>
 
 # zbi.baby
 
