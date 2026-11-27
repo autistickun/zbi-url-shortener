@@ -1,5 +1,7 @@
 # zbi.baby
 
+<img width="512" height="512" alt="logo" src="https://github.com/user-attachments/assets/a4cf54e4-8dc1-42ef-a1e1-613544b4fe5d" />
+
 A URL shortener that has no database. The whole shortened link is squeezed into
 the address itself, so nothing is ever stored, nothing can leak, and there is no
 key to sign up for.
